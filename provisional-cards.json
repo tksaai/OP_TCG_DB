@@ -1,5 +1,39 @@
 [
   {
+    "uniqueId": "EB06-001_EB06-001.jpg",
+    "cardNumber": "EB06-001",
+    "rawNumber": "EB06-001",
+    "cardName": "モンキー・D・ルフィ",
+    "furigana": "モンキー・ディー・ルフィ",
+    "rarity": "L",
+    "cardType": "LEADER",
+    "color": [
+      "赤",
+      "黒"
+    ],
+    "costLifeType": "ライフ",
+    "costLifeValue": 4,
+    "power": 5000,
+    "counter": "-",
+    "attribute": "打",
+    "features": [
+      "起動メイン 自分のドン!!１枚をレストにできる：自分のカード名の異なる特徴《東の海》と《麦わらの一味》を両方持つキャラが５枚いる場合、自分のキャラすべての元々のパワーを、このターン中、相手のリーダーと同じパワーにする。"
+    ],
+    "block": 5,
+    "effectText": "",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-001",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-001_EB06-001.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-001.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-11-29"
+  },
+  {
     "uniqueId": "ST37-001_ST37-001.png",
     "cardNumber": "ST37-001",
     "rawNumber": "ST37-001",
@@ -32,7 +66,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
+  },
+  {
+    "uniqueId": "ST37-005_ST37-005.jpg",
+    "cardNumber": "ST37-005",
+    "rawNumber": "ST37-005",
+    "cardName": "ナミ",
+    "furigana": "ナミ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": 1000,
+    "counter": 2000,
+    "attribute": "知",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "起動メイン このキャラをトラッシュに置くことができる：自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手キャラ１枚までを、このターン中、パワー-2000。",
+    "trigger": "",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+    "seriesTitle": "スタートデッキ 砂漠の王女と海賊たち",
+    "seriesCode": "ST-37",
+    "sourceModalId": "ST37-005",
+    "imagePath": "CardsWebP/Provisional/ST37/ST37-005_ST37-005.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST37-005.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST37",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST37-006_ST37-006.jpg",
@@ -66,7 +134,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST37-007_ST37-007.jpg",
@@ -100,7 +168,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
+  },
+  {
+    "uniqueId": "ST37-013_ST37-013.jpg",
+    "cardNumber": "ST37-013",
+    "rawNumber": "ST37-013",
+    "cardName": "ネフェルタリ・ビビ＆カルー",
+    "furigana": "",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": "-",
+    "counter": 1000,
+    "attribute": "-",
+    "features": [
+      "動物",
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "KO時 自分の手札からコスト5以下のキャラカード1枚までを、登場させる。起動メイン ターン1回 自分の手札1枚を捨てることができる：自分のリーダーがキャラ1枚にレストのドン!!1枚までを、付与する。その後、相手の手札が5枚以上ある場合、相手は自身の手札1枚を捨てる。",
+    "trigger": "",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+    "seriesTitle": "スタートデッキ 砂漠の王女と海賊たち",
+    "seriesCode": "ST-37",
+    "sourceModalId": "ST37-013",
+    "imagePath": "CardsWebP/Provisional/ST37/ST37-013_ST37-013.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST37-013.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST37",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST37-015_ST37-015.jpg",
@@ -134,7 +236,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST38-001_ST38-001.png",
@@ -169,7 +271,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
+  },
+  {
+    "uniqueId": "ST38-003_ST38-003.jpg",
+    "cardNumber": "ST38-003",
+    "rawNumber": "ST38-003",
+    "cardName": "ミス・オールサンデー",
+    "furigana": "ミス・オールサンデー",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "打",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "登場時 相手は自身の手札1枚を捨てる。KO時自分の手札から「ミス・オールサンデー」以外のコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。その後、相手のキャラ1枚までを、このターン中、パワー-2000",
+    "trigger": "",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】",
+    "seriesTitle": "スタートデッキ バロックワークス",
+    "seriesCode": "ST-38",
+    "sourceModalId": "ST38-003",
+    "imagePath": "CardsWebP/Provisional/ST38/ST38-003_ST38-003.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-003.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST38",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST38-004_ST38-004.jpg",
@@ -202,7 +337,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST38-008_ST38-008.jpg",
@@ -236,7 +371,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
+  },
+  {
+    "uniqueId": "ST38-011_ST38-011.jpg",
+    "cardNumber": "ST38-011",
+    "rawNumber": "ST38-011",
+    "cardName": "Mr.3(ギャルディーノ)",
+    "furigana": "ミスタースリーギャルディーノ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": 2000,
+    "counter": 2000,
+    "attribute": "特",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "登場時 カード1枚を引き、自分の手札1枚を捨てる。 KO時 相手コスト2以下のキャラ1枚までを、KOする。",
+    "trigger": "",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】",
+    "seriesTitle": "スタートデッキ バロックワークス",
+    "seriesCode": "ST-38",
+    "sourceModalId": "ST38-011",
+    "imagePath": "CardsWebP/Provisional/ST38/ST38-011_ST38-011.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-011.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST38",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
+    "provisionalUpdatedAt": "2026-11-29"
   },
   {
     "uniqueId": "ST38-015_SR38-015.jpg",
@@ -270,6 +438,6 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-22"
+    "provisionalUpdatedAt": "2026-11-29"
   }
 ]

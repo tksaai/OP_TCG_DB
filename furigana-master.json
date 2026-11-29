@@ -3051,6 +3051,11 @@
       "status": "verified",
       "source": "existing-card-data"
     },
+    "ネフェルタリ・ビビ＆カルー": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
     "ネプチューン": {
       "reading": "ネプチューン",
       "status": "verified",
