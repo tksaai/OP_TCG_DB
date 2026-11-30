@@ -5,6 +5,7 @@
     const MAX_LINES = 100;
     const MAX_COPIES = 4;
     const MAX_MAIN_DECK_SIZE = 50;
+    const MAX_EXPORT_COUNT = 9999;
     const CARD_NUMBER_PATTERN = /^[A-Z0-9]{1,12}-[A-Z0-9]{1,12}$/;
     const DECK_LINE_PATTERN = /^([1-4])\s*[xX×]\s*([A-Za-z0-9]{1,12}-[A-Za-z0-9]{1,12})$/;
 
@@ -128,9 +129,36 @@
         return `${lines.join('\r\n')}\r\n`;
     }
 
+    function serializeEntries(entries) {
+        const rawEntries = Array.isArray(entries)
+            ? entries
+            : Object.entries(entries || {});
+        const counts = new Map();
+
+        for (const [rawCardNumber, rawCount] of rawEntries) {
+            const cardNumber = normalizeCardNumber(rawCardNumber);
+            const count = Number(rawCount);
+            if (!cardNumber || !Number.isInteger(count) || count < 1 || count > MAX_EXPORT_COUNT) {
+                throw new Error('カード番号または枚数が正しくありません。');
+            }
+            const nextCount = (counts.get(cardNumber) || 0) + count;
+            if (nextCount > MAX_EXPORT_COUNT) {
+                throw new Error(`${cardNumber} の枚数が多すぎます。`);
+            }
+            counts.set(cardNumber, nextCount);
+        }
+
+        if (counts.size === 0) throw new Error('出力するカードがありません。');
+        const lines = [...counts.entries()]
+            .sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))
+            .map(([cardNumber, count]) => `${count}x${cardNumber}`);
+        return `${lines.join('\r\n')}\r\n`;
+    }
+
     global.OPTCGSimDeck = Object.freeze({
         parseDeck,
         serializeDeck,
+        serializeEntries,
         normalizeCardNumber,
         normalizeDeckName
     });

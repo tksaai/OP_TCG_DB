@@ -8,7 +8,7 @@
     <meta name="color-scheme" content="dark">
     <title>OP-TCG DB PWA</title>
     <!-- CSSファイル -->
-    <link rel="stylesheet" href="style.css?v=1.19.0">
+    <link rel="stylesheet" href="style.css?v=1.19.1">
     
     <!-- 2. Web App Manifest -->
     <link rel="manifest" href="manifest.json">
@@ -921,12 +921,12 @@
                     <section id="missing-cards-list" class="missing-cards-list" aria-label="デッキ内の所持枚数"></section>
                 </div>
                 <div class="modal-footer missing-cards-actions">
-                    <button id="missing-cards-copy-btn" class="modal-btn modal-btn-secondary missing-cards-action" type="button">
+                    <button id="missing-cards-copy-btn" class="modal-btn modal-btn-secondary missing-cards-action" type="button" aria-label="不足カードをOPTCGSim形式でコピー" title="不足カードをOPTCGSim形式でコピー">
                         <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <rect width="14" height="14" x="8" y="8" rx="2"></rect>
                             <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
                         </svg>
-                        <span>コピー</span>
+                        <span>SIM形式</span>
                     </button>
                     <button id="missing-cards-image-btn" class="modal-btn modal-btn-secondary missing-cards-action" type="button">
                         <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1070,16 +1070,16 @@
     </div>
 
     <!-- 22. メインスクリプト (defer を追加) -->
-    <script src="image-import.js?v=1.19.0" defer></script>
-    <script src="eight-pack-leader.js?v=1.19.0" defer></script>
-    <script src="deck-adjustments.js?v=1.19.0" defer></script>
-    <script src="deck-records.js?v=1.19.0" defer></script>
-    <script src="deck-variants.js?v=1.19.0" defer></script>
-    <script src="proxy-print.js?v=1.19.0" defer></script>
-    <script src="optcgsim-deck.js?v=1.19.0" defer></script>
-    <script src="google-drive-sync.js?v=1.19.0" defer></script>
-    <script src="card-data-diff.js?v=1.19.0" defer></script>
-    <script src="app.js?v=1.19.0" defer></script>
+    <script src="image-import.js?v=1.19.1" defer></script>
+    <script src="eight-pack-leader.js?v=1.19.1" defer></script>
+    <script src="deck-adjustments.js?v=1.19.1" defer></script>
+    <script src="deck-records.js?v=1.19.1" defer></script>
+    <script src="deck-variants.js?v=1.19.1" defer></script>
+    <script src="proxy-print.js?v=1.19.1" defer></script>
+    <script src="optcgsim-deck.js?v=1.19.1" defer></script>
+    <script src="google-drive-sync.js?v=1.19.1" defer></script>
+    <script src="card-data-diff.js?v=1.19.1" defer></script>
+    <script src="app.js?v=1.19.1" defer></script>
 
 </body>
 </html>

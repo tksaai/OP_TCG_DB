@@ -67,7 +67,7 @@
     const STANDARD_REGULATION_BASE_BLOCK = 2;
     const STANDARD_REGULATION_BLOCK_COUNT = 4;
     const STANDARD_REGULATION_EXTRA_BLOCKS = ['X'];
-    const APP_VERSION = '1.19.0'; // バージョン更新
+    const APP_VERSION = '1.19.1'; // バージョン更新
     const SERVICE_WORKER_PATH = './service-worker.js';
 
     let db;
@@ -6242,9 +6242,16 @@
         return lines.join('\n');
     }
 
-    async function copyMissingCardsList() {
+    function buildMissingCardsOptcgSimText(deck, ownedCards) {
+        const entries = getMissingCardEntries(deck, ownedCards)
+            .filter(entry => entry.missingCount > 0)
+            .map(entry => [entry.card.cardNumber, entry.missingCount]);
+        return entries.length > 0 ? getOptcgSimDeckApi().serializeEntries(entries) : '';
+    }
+
+    async function copyMissingCardsForOptcgSim() {
         if (!missingCardsDeck) return;
-        const text = buildMissingCardsShareText(missingCardsDeck, missingCardsOwned);
+        const text = buildMissingCardsOptcgSimText(missingCardsDeck, missingCardsOwned);
         if (!text) {
             showMessageToast('不足カードはありません。', 'info');
             return;
@@ -6253,10 +6260,10 @@
         try {
             await copyTextToClipboard(text);
             await savePromise;
-            showMessageToast('不足カードリストをコピーしました。', 'success');
+            showMessageToast('不足カードをSIM形式でコピーしました。', 'success');
         } catch (error) {
-            console.error('Failed to copy missing card list:', error);
-            showMessageToast('不足カードリストをコピーできませんでした。', 'error');
+            console.error('Failed to copy missing cards for OPTCGSim:', error);
+            showMessageToast('不足カードをSIM形式でコピーできませんでした。', 'error');
         }
     }
 
@@ -8961,7 +8968,7 @@
             dom.missingCardsFillBtn.addEventListener('click', () => setAllMissingOwnedCards(true));
         }
         if (dom.missingCardsCopyBtn) {
-            dom.missingCardsCopyBtn.addEventListener('click', copyMissingCardsList);
+            dom.missingCardsCopyBtn.addEventListener('click', copyMissingCardsForOptcgSim);
         }
         if (dom.missingCardsImageBtn) {
             dom.missingCardsImageBtn.addEventListener('click', exportMissingCardsImage);

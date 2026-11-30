@@ -62,6 +62,20 @@ test('OPTCGSim export uses canonical card numbers and round-trips', () => {
     );
 });
 
+test('shortage export uses OPTCGSim rows without deck size or leader requirements', () => {
+    const entries = Object.fromEntries(Array.from({ length: 60 }, (_, index) => [
+        `OP01-${String(index + 1).padStart(3, '0')}`,
+        index === 0 ? 12 : 1
+    ]));
+    const exported = optcgSim.serializeEntries(entries);
+    const lines = exported.trim().split('\r\n');
+
+    assert.equal(lines.length, 60);
+    assert.equal(lines[0], '12xOP01-001');
+    assert.equal(lines.at(-1), '1xOP01-060');
+    assert.ok(exported.endsWith('\r\n'));
+});
+
 test('OPTCGSim import validates rows, leader count and the 50-card upper limit', () => {
     assert.throws(
         () => optcgSim.parseDeck('5xST01-001', { resolveCard: resolveStarterCard }),
@@ -120,6 +134,10 @@ test('deck UI wires OPTCGSim text import, confirmation and clipboard copy', asyn
         app,
         /createDeckMenuItem\('OPTCGSim用にコピー', 'copy', \(\) => copyDeckForOptcgSim\(deck\)\)/u
     );
+    assert.match(html, /id="missing-cards-copy-btn"[^>]*aria-label="不足カードをOPTCGSim形式でコピー"/u);
+    assert.match(html, /id="missing-cards-copy-btn"[\s\S]*?<span>SIM形式<\/span>/u);
+    assert.match(app, /getOptcgSimDeckApi\(\)\.serializeEntries\(entries\)/u);
+    assert.match(app, /missingCardsCopyBtn\.addEventListener\('click', copyMissingCardsForOptcgSim\)/u);
     const copyFunctionStart = app.indexOf('async function copyDeckForOptcgSim(deck)');
     const copyFunctionEnd = app.indexOf('function compareDeckCards', copyFunctionStart);
     const copyFunction = app.slice(copyFunctionStart, copyFunctionEnd);
