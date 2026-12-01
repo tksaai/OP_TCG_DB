@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-11-30"
+    "provisionalUpdatedAt": "2026-12-01"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -66,7 +66,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-11-30"
+    "provisionalUpdatedAt": "2026-12-01"
+  },
+  {
+    "uniqueId": "EB06-017_EB06-017.png",
+    "cardNumber": "EB06-017",
+    "rawNumber": "EB06-017",
+    "cardName": "マキノ",
+    "furigana": "マキノ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "緑"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": 2000,
+    "attribute": "知",
+    "features": [
+      "東の海",
+      "フーシャ村"
+    ],
+    "block": 5,
+    "effectText": "登場時 相手のコスト3以下のキャラ1枚までを、レストにする。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-017",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-017_EB06-017.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-017.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-01"
   },
   {
     "uniqueId": "ST37-001_ST37-001.png",
