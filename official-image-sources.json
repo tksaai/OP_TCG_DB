@@ -44998,8 +44998,8 @@
     "rarity": "L",
     "cardType": "LEADER",
     "block": "",
-    "getInfo": "8パックバトル 2026年12月 参加記念品",
-    "label": "8パックバトル 2026年12月 参加記念品"
+    "getInfo": "8パックバトル 2027年1月 参加記念品",
+    "label": "8パックバトル 2027年1月 参加記念品"
   },
   "Cards/OP11/official/OP11-107_p1.png": {
     "source": "official",
@@ -47700,5 +47700,35 @@
     "block": "5",
     "getInfo": "ブースターパック 神の支配【OP-18】                                    \n                    カードリスト\n                                        商品情報",
     "label": "公式差分 3"
+  },
+  "Cards/OP17/official/OP17-048_p2.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/OP17-048_p2.png?261124",
+    "cardName": "シキ",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "フラッグシップバトル2027 1月上位記念品                                    \n                    カードリスト",
+    "label": "公式差分 3"
+  },
+  "Cards/OP18/official/OP18-119_p3.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/OP18-119_p3.png?261124",
+    "cardName": "シャムロック聖",
+    "rarity": "SEC",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "フラッグシップバトル2027 1月優勝記念品                                    \n                    カードリスト",
+    "label": "公式差分 4"
+  },
+  "Cards/P/official/P-162.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/P-162.png?261124",
+    "cardName": "Mr.プリンス",
+    "rarity": "P",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "交流会 2027年1月開催記念品                                    \n                    カードリスト",
+    "label": "通常"
   }
 }

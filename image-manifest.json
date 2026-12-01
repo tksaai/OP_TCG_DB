@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T05:50:07.558Z",
-  "totalCards": 3280,
-  "totalImages": 5495,
+  "generatedAt": "2026-12-01T15:44:28.887Z",
+  "totalCards": 3281,
+  "totalImages": 5498,
   "cards": {
     "DON-001": [
       {
@@ -53886,6 +53886,19 @@
         "path": "CardsWebP/OP17/official/OP17-048_p1.webp",
         "fallbackPath": "",
         "variantIndex": 1
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/OP17-048_p2.png?261124",
+        "cardName": "シキ",
+        "rarity": "SR",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "フラッグシップバトル2027 1月上位記念品                                    \n                    カードリスト",
+        "label": "別イラスト 3",
+        "path": "CardsWebP/OP17/official/OP17-048_p2.webp",
+        "fallbackPath": "",
+        "variantIndex": 2
       }
     ],
     "OP17-049": [
@@ -57516,6 +57529,19 @@
         "path": "CardsWebP/OP18/official/OP18-119_p2.webp",
         "fallbackPath": "",
         "variantIndex": 2
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/OP18-119_p3.png?261124",
+        "cardName": "シャムロック聖",
+        "rarity": "SEC",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "フラッグシップバトル2027 1月優勝記念品                                    \n                    カードリスト",
+        "label": "別イラスト 4",
+        "path": "CardsWebP/OP18/official/OP18-119_p3.webp",
+        "fallbackPath": "",
+        "variantIndex": 3
       }
     ],
     "P": [
@@ -57539,7 +57565,7 @@
         "rarity": "L",
         "cardType": "LEADER",
         "block": "",
-        "getInfo": "8パックバトル 2026年12月 参加記念品",
+        "getInfo": "8パックバトル 2027年1月 参加記念品",
         "label": "別イラスト 2",
         "path": "CardsWebP/P/official/P_p1.webp",
         "fallbackPath": "",
@@ -61163,6 +61189,21 @@
         "getInfo": "交流会 2026年11月開催記念品                                    \n                    カードリスト",
         "label": "通常",
         "path": "CardsWebP/P/official/P-160.webp",
+        "fallbackPath": "",
+        "variantIndex": 0
+      }
+    ],
+    "P-162": [
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/P-162.png?261124",
+        "cardName": "Mr.プリンス",
+        "rarity": "P",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "交流会 2027年1月開催記念品                                    \n                    カードリスト",
+        "label": "通常",
+        "path": "CardsWebP/P/official/P-162.webp",
         "fallbackPath": "",
         "variantIndex": 0
       }
