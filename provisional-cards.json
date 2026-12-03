@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-01"
+    "provisionalUpdatedAt": "2026-12-02"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-01"
+    "provisionalUpdatedAt": "2026-12-02"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -100,7 +100,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-01"
+    "provisionalUpdatedAt": "2026-12-02"
+  },
+  {
+    "uniqueId": "EB06-024_EB06-0024.png",
+    "cardNumber": "EB06-024",
+    "rawNumber": "EB06-024",
+    "cardName": "バギー",
+    "furigana": "バギー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": 5000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "東の海",
+      "バギー海賊団"
+    ],
+    "block": 5,
+    "effectText": "このキャラのアタックによって、相手にダメージを与えた時、自分か相手のデッキの上から3枚をトラッシュに置くことができる KO時 自分か相手のデッキの上から4枚をトラッシュに置くことができる。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-024",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-024_EB06-0024.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0024.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-02"
   },
   {
     "uniqueId": "ST37-001_ST37-001.png",
