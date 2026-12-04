@@ -1121,6 +1121,11 @@
       "status": "verified",
       "source": "existing-card-data"
     },
+    "カヤ＆メリー": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
     "カラーズトラップ": {
       "reading": "カラーズトラップ",
       "status": "verified",

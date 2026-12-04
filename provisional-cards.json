@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-02"
+    "provisionalUpdatedAt": "2026-12-03"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-02"
+    "provisionalUpdatedAt": "2026-12-03"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -100,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-02"
+    "provisionalUpdatedAt": "2026-12-03"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -134,7 +134,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-02"
+    "provisionalUpdatedAt": "2026-12-03"
+  },
+  {
+    "uniqueId": "EB06-033_EB06-033.png",
+    "cardNumber": "EB06-033",
+    "rawNumber": "EB06-033",
+    "cardName": "カヤ＆メリー",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "紫"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": 1000,
+    "attribute": "知",
+    "features": [
+      "東の海"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分のデッキの上から5枚を見て、ステージカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-033",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-033_EB06-033.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-033.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-03"
   },
   {
     "uniqueId": "ST37-001_ST37-001.png",
