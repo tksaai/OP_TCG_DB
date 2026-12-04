@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-03"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-03"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -100,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-03"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -134,7 +134,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-03"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "EB06-033_EB06-033.png",
@@ -167,7 +167,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-03"
+    "provisionalUpdatedAt": "2026-12-04"
+  },
+  {
+    "uniqueId": "EB06-042_EB06-042.png",
+    "cardNumber": "EB06-042",
+    "rawNumber": "EB06-042",
+    "cardName": "ウソップ海賊団",
+    "furigana": "ウソップカイゾクダン",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": "-",
+    "counter": 1000,
+    "attribute": "知",
+    "features": [
+      "東の海",
+      "ウソップ海賊団"
+    ],
+    "block": 5,
+    "effectText": "ブロッカー 起動メイン このキャラをトラッシュに置くことができる:自分のトラッシュからパワー1000の「ウソップ」1枚までを、登場させる。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-042",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-042_EB06-042.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-042.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "ST37-001_ST37-001.png",
@@ -407,7 +441,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "ST38-003_ST38-003.jpg",
@@ -440,7 +474,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "ST38-004_ST38-004.jpg",
@@ -473,7 +507,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "ST38-008_ST38-008.jpg",
@@ -507,7 +541,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "ST38-011_ST38-011.jpg",
@@ -540,7 +574,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-04"
+  },
+  {
+    "uniqueId": "ST38-013_ST38-013.jpg",
+    "cardNumber": "ST38-013",
+    "rawNumber": "ST38-013",
+    "cardName": "Mr.5(ジェム)",
+    "furigana": "ミスターファイブジェム",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 6,
+    "power": 7000,
+    "counter": 1000,
+    "attribute": "特",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分のリーダーが「B・W」を含む特徴を持ち、相手の元々のコスト4以上のキャラが2枚以上いる場合、相手のコスト5以下のキャラ1枚までを、KOする。KO時 相手の手札が6枚以上ある場合、相手は自身の手札2枚を捨てる。",
+    "trigger": "",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】",
+    "seriesTitle": "スタートデッキ バロックワークス",
+    "seriesCode": "ST-38",
+    "sourceModalId": "ST38-013",
+    "imagePath": "CardsWebP/Provisional/ST38/ST38-013_ST38-013.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-013.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST38",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
+    "provisionalUpdatedAt": "2026-12-04"
   },
   {
     "uniqueId": "ST38-015_SR38-015.jpg",
@@ -574,6 +641,6 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-04"
   }
 ]
