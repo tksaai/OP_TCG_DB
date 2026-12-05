@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -100,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -134,7 +134,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "EB06-033_EB06-033.png",
@@ -167,7 +167,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "EB06-042_EB06-042.png",
@@ -201,7 +201,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
+    "uniqueId": "EB06-052_EB06-052.png",
+    "cardNumber": "EB06-052",
+    "rawNumber": "EB06-052",
+    "cardName": "ウシアーノ",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黄"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 5000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "ミンク族",
+      "革命軍"
+    ],
+    "block": 5,
+    "effectText": "KO時 自分のデッキの上から1枚までを、ライフの上に加える。",
+    "trigger": "自分のリーダーが特徴《革命軍》を持ち、お互いのライフの合計枚数が5枚以下の場合、このカードを登場させる。",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-052",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-052_EB06-052.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-052.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST37-001_ST37-001.png",
@@ -236,7 +270,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST37-005_ST37-005.jpg",
@@ -270,7 +304,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST37-006_ST37-006.jpg",
@@ -304,7 +338,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST37-007_ST37-007.jpg",
@@ -338,7 +372,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
+    "uniqueId": "ST37-012_ST37-012.png",
+    "cardNumber": "ST37-012",
+    "rawNumber": "ST37-012",
+    "cardName": "チャカ＆ペル",
+    "furigana": "チャカペル",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "速攻 (このカードは登場したターンにアタックできる)相手のアタック時 ターン１回 自分の手札1枚を捨てることができる:自分のリーダーが特徴《アラバスタ王国》を持つ場合、アタックの対象をこのキャラにする",
+    "trigger": "",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+    "seriesTitle": "スタートデッキ 砂漠の王女と海賊たち",
+    "seriesCode": "ST-37",
+    "sourceModalId": "ST37-012",
+    "imagePath": "CardsWebP/Provisional/ST37/ST37-012_ST37-012.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST37-012.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST37",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST37-013_ST37-013.jpg",
@@ -372,7 +439,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST37-015_ST37-015.jpg",
@@ -406,7 +473,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST37",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-37/",
-    "provisionalUpdatedAt": "2026-11-29"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-001_ST38-001.png",
@@ -441,7 +508,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-003_ST38-003.jpg",
@@ -474,7 +541,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-004_ST38-004.jpg",
@@ -507,7 +574,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
+    "uniqueId": "ST38-005_ST38-005.png",
+    "cardNumber": "ST38-005",
+    "rawNumber": "ST38-005",
+    "cardName": "ミス・ダブルフィンガー(ザラ)",
+    "furigana": "ミス・ダブルフィンガーザラ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "ブロッカー (相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)登場時/KO時 自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。その後、カード1枚を引き、自分の手札1枚を捨てる。",
+    "trigger": "",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】",
+    "seriesTitle": "スタートデッキ バロックワークス",
+    "seriesCode": "ST-38",
+    "sourceModalId": "ST38-005",
+    "imagePath": "CardsWebP/Provisional/ST38/ST38-005_ST38-005.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-005.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "ST38",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-008_ST38-008.jpg",
@@ -541,7 +641,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-011_ST38-011.jpg",
@@ -574,7 +674,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-013_ST38-013.jpg",
@@ -607,7 +707,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   },
   {
     "uniqueId": "ST38-015_SR38-015.jpg",
@@ -641,6 +741,6 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "ST38",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/ST-38/",
-    "provisionalUpdatedAt": "2026-12-04"
+    "provisionalUpdatedAt": "2026-12-05"
   }
 ]
