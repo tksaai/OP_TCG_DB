@@ -35,6 +35,40 @@
     "provisionalUpdatedAt": "2026-12-05"
   },
   {
+    "uniqueId": "EB06-003_EB06-003.png",
+    "cardNumber": "EB06-003",
+    "rawNumber": "EB06-003",
+    "cardName": "シャンクス",
+    "furigana": "シャンクス",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 7,
+    "power": 8000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "東の海",
+      "赤髪海賊団"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分のリーダーが特徴《赤髪海賊団》を持つ場合、自分の手札からパワー7000の特徴《赤髪海賊団》を持つキャラカード1枚までを、登場させる。相手のアタック時 自分の手札2枚を捨てることができる：自分のリーダーを、このターン中、元々のパワー7000にする。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-003",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-003_EB06-003.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-003.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
     "uniqueId": "EB06-007_EB06-007.png",
     "cardNumber": "EB06-007",
     "rawNumber": "EB06-007",
@@ -63,6 +97,40 @@
     "sourceModalId": "EB06-007",
     "imagePath": "CardsWebP/Provisional/EB06/EB06-007_EB06-007.webp",
     "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-007.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
+    "uniqueId": "EB06-009_EB06-009.png",
+    "cardNumber": "EB06-009",
+    "rawNumber": "EB06-009",
+    "cardName": "ロロノア・ゾロ",
+    "furigana": "ロロノア・ゾロ",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 2,
+    "power": 1000,
+    "counter": 1000,
+    "attribute": "斬",
+    "features": [
+      "東の海",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "ターン1回 自分のキャラが相手の効果で場を離れる場合、代わりに自分の手札2枚を捨てることができる。登場時 自分の手札からパワー2000以下のキャラカード2枚を捨てることができる：自分のリーダーが特徴《麦わらの一味》を持つ場合、カード4枚を引く。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-009",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-009_EB06-009.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-009.png",
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
@@ -170,6 +238,40 @@
     "provisionalUpdatedAt": "2026-12-05"
   },
   {
+    "uniqueId": "EB06-037_EB06-037.png",
+    "cardNumber": "EB06-037",
+    "rawNumber": "EB06-037",
+    "cardName": "スモーカー",
+    "furigana": "スモーカー",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "紫"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 5000,
+    "counter": 1000,
+    "attribute": "特",
+    "features": [
+      "東の海",
+      "海軍"
+    ],
+    "block": 5,
+    "effectText": "ターン1回 自分のキャラが相手の効果でKOされる場合、代わりにドン!!－1できる。登場時 自分の手札から特徴《海軍》を持つカード1枚を捨てることができる：カード2枚を引き、ドン!!デッキからドン!!1枚までを、アクティブで追加する。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-037",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-037_EB06-037.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-037.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
     "uniqueId": "EB06-042_EB06-042.png",
     "cardNumber": "EB06-042",
     "rawNumber": "EB06-042",
@@ -204,6 +306,40 @@
     "provisionalUpdatedAt": "2026-12-05"
   },
   {
+    "uniqueId": "EB06-045_EB06-045.png",
+    "cardNumber": "EB06-045",
+    "rawNumber": "EB06-045",
+    "cardName": "ナミ",
+    "furigana": "ナミ",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 1000,
+    "counter": 1000,
+    "attribute": "知",
+    "features": [
+      "東の海",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分のリーダーが特徴《麦わらの一味》を持つ場合、以下から1つを選ぶ。・自分のトラッシュから「ナミ」以外のパワー1000のキャラカード2枚までを、登場させる。・自分のトラッシュからコスト4以下のキャラカード3枚までを、手札に加える。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-045",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-045_EB06-045.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-045.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
     "uniqueId": "EB06-052_EB06-052.png",
     "cardNumber": "EB06-052",
     "rawNumber": "EB06-052",
@@ -232,6 +368,74 @@
     "sourceModalId": "EB06-052",
     "imagePath": "CardsWebP/Provisional/EB06/EB06-052_EB06-052.webp",
     "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-052.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
+    "uniqueId": "EB06-055_EB06-055.png",
+    "cardNumber": "EB06-055",
+    "rawNumber": "EB06-055",
+    "cardName": "ジュラキール・ミホーク",
+    "furigana": "",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "黄"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 7,
+    "power": 8000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "東の海",
+      "王下七武海"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分の手札からトリガーを持つカード3枚を公開できる：カード3枚を引く。",
+    "trigger": "相手の、コスト7以下の属性（斬）を持つキャラかコスト5以下のキャラ1枚までを、KOする。",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-055",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-055_EB06-055.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-055.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-05"
+  },
+  {
+    "uniqueId": "EB06-058_EB06-058.png",
+    "cardNumber": "EB06-058",
+    "rawNumber": "EB06-058",
+    "cardName": "モンキー・D・ドラゴン",
+    "furigana": "モンキー・ディー・ドラゴン",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "黄"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 9,
+    "power": 11000,
+    "counter": "-",
+    "attribute": "特",
+    "features": [
+      "東の海",
+      "革命軍"
+    ],
+    "block": 5,
+    "effectText": "速攻：キャラ登場時 自分のリーダーが「モンキー・D・ルフィ」か特徴《革命軍》を持つ場合、自分のリーダーにレストのドン!!3枚までを、付与する。その後、相手のライフの上から1枚までを、トラッシュに置く。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-058",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-058_EB06-058.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-058.png",
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",

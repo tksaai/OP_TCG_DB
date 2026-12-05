@@ -2301,6 +2301,11 @@
       "status": "verified",
       "source": "existing-card-data"
     },
+    "ジュラキール・ミホーク": {
+      "reading": "ジュラキール・ミホーク",
+      "status": "suggested",
+      "source": "kana-rule"
+    },
     "ジュラキュール・ミホーク": {
       "reading": "ジュラキュール・ミホーク",
       "status": "verified",
