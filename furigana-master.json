@@ -2721,6 +2721,11 @@
       "status": "verified",
       "source": "existing-card-data"
     },
+    "チャカ&ペル": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
     "チャカ＆ペル": {
       "reading": "チャカペル",
       "status": "verified",
@@ -2948,11 +2953,6 @@
     },
     "ドン・アッチーノ": {
       "reading": "ドン・アッチーノ",
-      "status": "verified",
-      "source": "existing-card-data"
-    },
-    "ドン!!カード": {
-      "reading": "ドンカード",
       "status": "verified",
       "source": "existing-card-data"
     },
