@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-003_EB06-003.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -100,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-009_EB06-009.png",
@@ -134,7 +134,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
+  },
+  {
+    "uniqueId": "EB06-016_EB06-016.jpg",
+    "cardNumber": "EB06-016",
+    "rawNumber": "EB06-016",
+    "cardName": "クロ",
+    "furigana": "クロ",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "緑"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": 1000,
+    "attribute": "斬",
+    "features": [
+      "東の海",
+      "クロネコ海賊団"
+    ],
+    "block": 5,
+    "effectText": "自分のターン終了時 自分の特徴《東の海》を持つキャラ1枚までを、アクティブにする。起動メイン ターン1回 相手のキャラ1枚に相手のレストのドン!!1枚を付与できる:自分のドン!!1枚までを、アクティブにする。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-016",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-016_EB06-016.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-016.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -168,7 +202,42 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
+  },
+  {
+    "uniqueId": "EB06-022_EB06-022.jpg",
+    "cardNumber": "EB06-022",
+    "rawNumber": "EB06-022",
+    "cardName": "アーロン",
+    "furigana": "アーロン",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 7,
+    "power": 8000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "魚人族",
+      "東の海",
+      "アーロン一味"
+    ],
+    "block": 5,
+    "effectText": "自分のリーダーが特徴《魚人族》を持つ場合、このキャラは 速攻 を得る。登場時 カード3枚を引き、自分の手札からコスト1の特徴《魚人族》を持つキャラカード1枚までを、登場させる。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-022",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-022_EB06-022.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-022.jpg",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -202,7 +271,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-033_EB06-033.png",
@@ -235,7 +304,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-037_EB06-037.png",
@@ -269,7 +338,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-042_EB06-042.png",
@@ -303,7 +372,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-045_EB06-045.png",
@@ -337,7 +406,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-052_EB06-052.png",
@@ -371,7 +440,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-055_EB06-055.png",
@@ -405,7 +474,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "EB06-058_EB06-058.png",
@@ -439,7 +508,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-05"
+    "provisionalUpdatedAt": "2026-12-09"
   },
   {
     "uniqueId": "ST37-001_ST37-001.png",
