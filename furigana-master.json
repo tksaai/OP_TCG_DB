@@ -186,6 +186,11 @@
       "status": "pending",
       "source": "new-card"
     },
+    "Mr.0(クロコダイル)": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
     "Mr.0（クロコダイル）": {
       "reading": "",
       "status": "pending",
@@ -966,6 +971,11 @@
       "status": "pending",
       "source": "new-card"
     },
+    "おれはお前を越えていく!!!!": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
     "おれはルフィ!!海賊王になる男だ!!": {
       "reading": "オレハルフィカイゾクオウニナルオトコダ",
       "status": "verified",
@@ -1042,6 +1052,11 @@
       "source": "new-card"
     },
     "お前の方が 小物だろ!!!": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
+    "お前は何もわかっちゃいねェ…!!!": {
       "reading": "",
       "status": "pending",
       "source": "new-card"
@@ -1600,6 +1615,11 @@
       "reading": "コノオレヲコエテミヨロロノア",
       "status": "verified",
       "source": "existing-card-data"
+    },
+    "このおれを誰だと思ってやがる!!!": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
     },
     "この海で一番自由な奴が海賊王だ!!!": {
       "reading": "コノウミデイチバンジユウナヤツガカイゾクオウダ",
@@ -2948,6 +2968,11 @@
     },
     "ドン・アッチーノ": {
       "reading": "ドン・アッチーノ",
+      "status": "verified",
+      "source": "existing-card-data"
+    },
+    "ドン!!カード": {
+      "reading": "ドンカード",
       "status": "verified",
       "source": "existing-card-data"
     },
@@ -5505,6 +5530,11 @@
       "reading": "ショウシャダケガセイギダ",
       "status": "verified",
       "source": "existing-card-data"
+    },
+    "勝負ありだ 直 毒が体をめぐる": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
     },
     "小熊玩具": {
       "reading": "リトルベアトイ",

@@ -47730,5 +47730,345 @@
     "block": "5",
     "getInfo": "交流会 2027年1月開催記念品                                    \n                    カードリスト",
     "label": "通常"
+  },
+  "Cards/ST37/official/ST37-001.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-001.png?261124",
+    "cardName": "モンキー・Ｄ・ルフィ",
+    "rarity": "L",
+    "cardType": "LEADER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-002.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-002.png?261124",
+    "cardName": "ウソップ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-003.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-003.png?261124",
+    "cardName": "サンジ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-004.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-004.png?261124",
+    "cardName": "トニートニー・チョッパー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-005.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-005.png?261124",
+    "cardName": "ナミ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-006.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-006.png?261124",
+    "cardName": "ポートガス・Ｄ・エース",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-007.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-007.png?261124",
+    "cardName": "モンキー・Ｄ・ルフィ",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-008.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-008.png?261124",
+    "cardName": "ロロノア・ゾロ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-009.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-009.png?261124",
+    "cardName": "イガラム",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-010.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-010.png?261124",
+    "cardName": "コーザ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-011.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-011.png?261124",
+    "cardName": "スモーカー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-012.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-012.png?261124",
+    "cardName": "チャカ＆ペル",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-013.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-013.png?261124",
+    "cardName": "ネフェルタリ・ビビ＆カルー",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-014.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-014.png?261124",
+    "cardName": "マツゲ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-015.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-015.png?261124",
+    "cardName": "お前の方が 小物だろ!!!",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-016.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-016.png?261124",
+    "cardName": "お前は何もわかっちゃいねェ…!!!",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST37/official/ST37-017.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-017.png?261124",
+    "cardName": "おれはお前を越えていく!!!!",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "block": "5",
+    "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-001.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-001.png?261124",
+    "cardName": "Mr.0(クロコダイル)",
+    "rarity": "L",
+    "cardType": "LEADER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-002.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-002.png?261124",
+    "cardName": "ミス・ウェンズデー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-003.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-003.png?261124",
+    "cardName": "ミス・オールサンデー",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-004.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-004.png?261124",
+    "cardName": "ミス・ゴールデンウィーク(マリアンヌ)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-005.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-005.png?261124",
+    "cardName": "ミス・ダブルフィンガー(ザラ)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-006.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-006.png?261124",
+    "cardName": "ミス・バレンタイン(ミキータ)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-007.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-007.png?261124",
+    "cardName": "ミス・メリークリスマス(ドロフィー)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-008.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-008.png?261124",
+    "cardName": "Mr.0(クロコダイル)",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-009.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-009.png?261124",
+    "cardName": "Mr.1(ダズ・ボーネス)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-010.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-010.png?261124",
+    "cardName": "Mr.2・ボン・クレー(ベンサム)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-011.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-011.png?261124",
+    "cardName": "Mr.3(ギャルディーノ)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-012.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-012.png?261124",
+    "cardName": "Mr.4(ベーブ)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-013.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-013.png?261124",
+    "cardName": "Mr.5(ジェム)",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-014.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-014.png?261124",
+    "cardName": "Mr.9",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-015.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-015.png?261124",
+    "cardName": "自惚れるなよ 小物が……",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-016.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-016.png?261124",
+    "cardName": "このおれを誰だと思ってやがる!!!",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
+  },
+  "Cards/ST38/official/ST38-017.png": {
+    "source": "official",
+    "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-017.png?261124",
+    "cardName": "勝負ありだ 直 毒が体をめぐる",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "block": "5",
+    "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+    "label": "通常"
   }
 }
