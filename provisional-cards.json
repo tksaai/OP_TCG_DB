@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-003_EB06-003.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -100,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-008_EB06-0080.png",
@@ -134,7 +134,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-009_EB06-009.png",
@@ -168,7 +168,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-013_EB06-013.png",
@@ -202,7 +202,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-016_EB06-016.jpg",
@@ -236,7 +236,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -270,7 +270,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-022_EB06-022.jpg",
@@ -305,7 +305,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -339,7 +339,42 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
+  },
+  {
+    "uniqueId": "EB06-025_EB06-0025.png",
+    "cardNumber": "EB06-025",
+    "rawNumber": "EB06-025",
+    "cardName": "はっちゃん",
+    "furigana": "ハッチャン",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": 2000,
+    "counter": 2000,
+    "attribute": "斬",
+    "features": [
+      "魚人族",
+      "東の海",
+      "アーロン一味"
+    ],
+    "block": 5,
+    "effectText": "KO時 カード2枚を引き、自分の手札1枚を捨てる。起動メイン このキャラをトラッシュに置くことができる：カード2枚を引き、自分の手札2枚を好きな順番でデッキの下に置く。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-025",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-025_EB06-0025.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0025.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-033_EB06-033.png",
@@ -372,7 +407,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
+  },
+  {
+    "uniqueId": "EB06-034_EB06-0034.png",
+    "cardNumber": "EB06-034",
+    "rawNumber": "EB06-034",
+    "cardName": "クロッカス",
+    "furigana": "クロッカス",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "紫"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 2,
+    "power": 1000,
+    "counter": 1000,
+    "attribute": "知",
+    "features": [
+      "元ロジャー海賊団"
+    ],
+    "block": 5,
+    "effectText": "自分のリーダーが「ロジャー海賊団」を含む特徴を持つ場合、このキャラは〈ブロッカー〉を得る。登場時 自分の付与されているドン!!がある場合、ドン!!デッキからドン!!1枚までを、レストで追加する。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-034",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-034_EB06-0034.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0034.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-037_EB06-037.png",
@@ -406,7 +474,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-042_EB06-042.png",
@@ -440,7 +508,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-045_EB06-045.png",
@@ -474,7 +542,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-052_EB06-052.png",
@@ -508,7 +576,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-055_EB06-055.png",
@@ -542,7 +610,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   },
   {
     "uniqueId": "EB06-058_EB06-058.png",
@@ -576,6 +644,6 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-15"
+    "provisionalUpdatedAt": "2026-12-17"
   }
 ]
