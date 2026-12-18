@@ -32,7 +32,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-002_EB06-002.png",
+    "cardNumber": "EB06-002",
+    "rawNumber": "EB06-002",
+    "cardName": "サンジ",
+    "furigana": "サンジ",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 1000,
+    "counter": 2000,
+    "attribute": "打",
+    "features": [
+      "東の海",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "手札のこのカードは、自分の元々のパワー7000以上のキャラがいない場合、コスト-2。 登場時このキャラは、このターン中、速攻を得る。その後、相手のレストのキャラ1枚までを、このターン中、パワー-4000。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-002",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-002_EB06-002.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-002.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-003_EB06-003.png",
@@ -66,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -100,7 +134,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-008_EB06-0080.png",
@@ -134,7 +168,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-009_EB06-009.png",
@@ -168,7 +202,40 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-012_EB06-012.png",
+    "cardNumber": "EB06-012",
+    "rawNumber": "EB06-012",
+    "cardName": "アディオ&神の息吹",
+    "furigana": "",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "緑"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 9,
+    "power": 10000,
+    "counter": "-",
+    "attribute": "特",
+    "features": [
+      "ODYSSEY"
+    ],
+    "block": 5,
+    "effectText": "登場時自分のリーダーが特徴《ODYSSEY》を持つ場合、相手のキャラ1枚までを、レストにし、相手のレストのコスト5以下のキャラ1枚までを、KOする。その後、相手のレストのキャラ1枚までは、次の相手のリフレッシュフェイズでアクティブにならない。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-012",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-012_EB06-012.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-012.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-013_EB06-013.png",
@@ -202,7 +269,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-016_EB06-016.jpg",
@@ -236,7 +303,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -270,7 +337,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-022_EB06-022.jpg",
@@ -305,7 +372,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -339,7 +406,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-025_EB06-0025.png",
@@ -374,7 +441,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-027_EB06-027.png",
+    "cardNumber": "EB06-027",
+    "rawNumber": "EB06-027",
+    "cardName": "ルーシー",
+    "furigana": "ルーシー",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 6,
+    "power": 8000,
+    "counter": "-",
+    "attribute": "打",
+    "features": [
+      "ドレスローザ",
+      "革命軍"
+    ],
+    "block": 5,
+    "effectText": "ブロッカー 登場時自分のリーダーが特徴《ドレスローザ》を持つ場合、自分の手札からコスト4以下の特徴《ドレスローザ》を持つイベント1枚までを、発動する。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-027",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-027_EB06-027.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-027.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-033_EB06-033.png",
@@ -407,7 +508,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-034_EB06-0034.png",
@@ -440,7 +541,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-036_EB06-036.png",
+    "cardNumber": "EB06-036",
+    "rawNumber": "EB06-036",
+    "cardName": "スコッパー・ギャバン",
+    "furigana": "スコッパー・ギャバン",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "紫"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 7,
+    "power": 9000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "エルバフ",
+      "元ロジャー海賊団"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分の付与されているドン!!がある場合、ドン!!デッキからドン!!1枚までを、レストで追加する。その後、相手のライフの上から1枚までを、持ち主の手札に加える。 アタック時相手のパワー6000以下のキャラ1枚までを、このターン中、効果を無効にする。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-036",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-036_EB06-036.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-036.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-037_EB06-037.png",
@@ -474,7 +609,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-042_EB06-042.png",
@@ -508,7 +643,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-044_EB06-0044.png",
+    "cardNumber": "EB06-044",
+    "rawNumber": "EB06-044",
+    "cardName": "コビー",
+    "furigana": "コビー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": 4000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "東の海",
+      "海軍"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分の手札から特徴《海軍》を持つカード2枚を捨てることができる：自分のリーダーが特徴《海軍》を持つ場合、カード4枚を引く",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-044",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-044_EB06-0044.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0044.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-045_EB06-045.png",
@@ -542,7 +711,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-047_EB06-047.png",
+    "cardNumber": "EB06-047",
+    "rawNumber": "EB06-047",
+    "cardName": "モンキー・D・ルフィ",
+    "furigana": "モンキー・ディー・ルフィ",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": 2000,
+    "attribute": "打",
+    "features": [
+      "東の海",
+      "フーシャ村"
+    ],
+    "block": 5,
+    "effectText": "起動メインこのキャラをトラッシュに置くことができる：自分のトラッシュからパワー1000の「モンキー・D・ルフィ」1枚までを、登場させる。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-047",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-047_EB06-047.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-047.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-052_EB06-052.png",
@@ -576,7 +779,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
+  },
+  {
+    "uniqueId": "EB06-053_EB06-053.png",
+    "cardNumber": "EB06-053",
+    "rawNumber": "EB06-053",
+    "cardName": "ガン・フォール&ピエール",
+    "furigana": "",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "黄"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "動物",
+      "空島"
+    ],
+    "block": 5,
+    "effectText": "ブロッカー KO時自分の手札1枚を捨てることができる：相手のライフの枚数以下のコストを持つ相手のキャラ1枚までを、KOする。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-053",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-053_EB06-053.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-053.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-055_EB06-055.png",
@@ -610,7 +847,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   },
   {
     "uniqueId": "EB06-058_EB06-058.png",
@@ -644,6 +881,6 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-17"
+    "provisionalUpdatedAt": "2026-12-18"
   }
 ]

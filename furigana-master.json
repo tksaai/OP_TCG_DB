@@ -421,6 +421,11 @@
       "status": "verified",
       "source": "existing-card-data"
     },
+    "アディオ&神の息吹": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
+    },
     "アトモス": {
       "reading": "アトモス",
       "status": "verified",
@@ -1210,6 +1215,11 @@
       "reading": "ガン・フォール",
       "status": "verified",
       "source": "existing-card-data"
+    },
+    "ガン・フォール&ピエール": {
+      "reading": "",
+      "status": "pending",
+      "source": "new-card"
     },
     "ガンズイ": {
       "reading": "ガンズイ",
