@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T05:29:07.757Z",
+  "generatedAt": "2026-12-18T09:27:54.966Z",
   "totalCards": 3315,
-  "totalImages": 5532,
+  "totalImages": 5549,
   "cards": {
     "DON-001": [
       {
@@ -72022,6 +72022,19 @@
         "path": "CardsWebP/ST38/official/ST38-001.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-001_p1.png?261124",
+        "cardName": "Mr.0(クロコダイル)",
+        "rarity": "L",
+        "cardType": "LEADER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-001_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-002": [
@@ -72037,6 +72050,19 @@
         "path": "CardsWebP/ST38/official/ST38-002.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-002_p1.png?261124",
+        "cardName": "ミス・ウェンズデー",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-002_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-003": [
@@ -72052,6 +72078,19 @@
         "path": "CardsWebP/ST38/official/ST38-003.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-003_p1.png?261124",
+        "cardName": "ミス・オールサンデー",
+        "rarity": "SR",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-003_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-004": [
@@ -72067,6 +72106,19 @@
         "path": "CardsWebP/ST38/official/ST38-004.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-004_p1.png?261124",
+        "cardName": "ミス・ゴールデンウィーク(マリアンヌ)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-004_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-005": [
@@ -72082,6 +72134,19 @@
         "path": "CardsWebP/ST38/official/ST38-005.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-005_p1.png?261124",
+        "cardName": "ミス・ダブルフィンガー(ザラ)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-005_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-006": [
@@ -72097,6 +72162,19 @@
         "path": "CardsWebP/ST38/official/ST38-006.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-006_p1.png?261124",
+        "cardName": "ミス・バレンタイン(ミキータ)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-006_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-007": [
@@ -72112,6 +72190,19 @@
         "path": "CardsWebP/ST38/official/ST38-007.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-007_p1.png?261124",
+        "cardName": "ミス・メリークリスマス(ドロフィー)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-007_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-008": [
@@ -72127,6 +72218,19 @@
         "path": "CardsWebP/ST38/official/ST38-008.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-008_p1.png?261124",
+        "cardName": "Mr.0(クロコダイル)",
+        "rarity": "SR",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-008_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-009": [
@@ -72142,6 +72246,19 @@
         "path": "CardsWebP/ST38/official/ST38-009.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-009_p1.png?261124",
+        "cardName": "Mr.1(ダズ・ボーネス)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-009_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-010": [
@@ -72157,6 +72274,19 @@
         "path": "CardsWebP/ST38/official/ST38-010.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-010_p1.png?261124",
+        "cardName": "Mr.2・ボン・クレー(ベンサム)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-010_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-011": [
@@ -72172,6 +72302,19 @@
         "path": "CardsWebP/ST38/official/ST38-011.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-011_p1.png?261124",
+        "cardName": "Mr.3(ギャルディーノ)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-011_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-012": [
@@ -72187,6 +72330,19 @@
         "path": "CardsWebP/ST38/official/ST38-012.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-012_p1.png?261124",
+        "cardName": "Mr.4(ベーブ)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-012_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-013": [
@@ -72202,6 +72358,19 @@
         "path": "CardsWebP/ST38/official/ST38-013.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-013_p1.png?261124",
+        "cardName": "Mr.5(ジェム)",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-013_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-014": [
@@ -72217,6 +72386,19 @@
         "path": "CardsWebP/ST38/official/ST38-014.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-014_p1.png?261124",
+        "cardName": "Mr.9",
+        "rarity": "C",
+        "cardType": "CHARACTER",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-014_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-015": [
@@ -72232,6 +72414,19 @@
         "path": "CardsWebP/ST38/official/ST38-015.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-015_p1.png?261124",
+        "cardName": "自惚れるなよ 小物が……",
+        "rarity": "C",
+        "cardType": "EVENT",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-015_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-016": [
@@ -72247,6 +72442,19 @@
         "path": "CardsWebP/ST38/official/ST38-016.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-016_p1.png?261124",
+        "cardName": "このおれを誰だと思ってやがる!!!",
+        "rarity": "C",
+        "cardType": "EVENT",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-016_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ],
     "ST38-017": [
@@ -72262,6 +72470,19 @@
         "path": "CardsWebP/ST38/official/ST38-017.webp",
         "fallbackPath": "",
         "variantIndex": 0
+      },
+      {
+        "source": "official",
+        "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-017_p1.png?261124",
+        "cardName": "勝負ありだ 直 毒が体をめぐる",
+        "rarity": "C",
+        "cardType": "EVENT",
+        "block": "5",
+        "getInfo": "スタートデッキ バロックワークス【ST-38】                                    \n                    カードリスト\n                                        商品情報",
+        "label": "別イラスト 2",
+        "path": "CardsWebP/ST38/official/ST38-017_p1.webp",
+        "fallbackPath": "",
+        "variantIndex": 1
       }
     ]
   }
