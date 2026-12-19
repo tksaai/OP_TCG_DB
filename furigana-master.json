@@ -2396,6 +2396,11 @@
       "status": "pending",
       "source": "new-card"
     },
+    "ジロン": {
+      "reading": "ジロン",
+      "status": "suggested",
+      "source": "kana-rule"
+    },
     "ジンベエ": {
       "reading": "ジンベエ",
       "status": "verified",
