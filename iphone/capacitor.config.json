@@ -1,0 +1,7 @@
+{
+  "appId": "com.tksaai.optcgdb",
+  "appName": "OP-TCG DB",
+  "webDir": "www",
+  "backgroundColor": "#121212",
+  "ios": { "contentInset": "never", "preferredContentMode": "mobile" }
+}

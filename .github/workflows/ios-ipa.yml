@@ -1,0 +1,66 @@
+name: Build iPhone IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ios/unsigned-ipa, main]
+    paths:
+      - .github/workflows/ios-ipa.yml
+      - iphone/**
+      - '*.js'
+      - index.html
+      - style.css
+      - icons/**
+      - guide/**
+      - legal/**
+      - privacy/**
+      - terms/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: iphone
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: iphone/package-lock.json
+      - name: Prepare bundled cards and iOS project
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          npm test
+      - name: Build for physical iPhones without signing
+        run: |
+          xcodebuild -version
+          xcodebuild -project ios/App/App.xcodeproj -scheme App \
+            -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" build
+      - name: Package and check the IPA
+        run: |
+          bash package-ipa.sh "$RUNNER_TEMP/DerivedData/Build/Products/Release-iphoneos/App.app" \
+            "$RUNNER_TEMP/OP-TCG-DB-unsigned.ipa"
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: OP-TCG-DB-unsigned
+          path: ${{ runner.temp }}/OP-TCG-DB-unsigned.ipa
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
