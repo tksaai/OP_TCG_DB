@@ -32,7 +32,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-002_EB06-002.png",
@@ -66,7 +66,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-003_EB06-003.png",
@@ -100,7 +100,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-004_EB06-004.png",
@@ -134,7 +134,41 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
+  },
+  {
+    "uniqueId": "EB06-006_EB06-0006.png",
+    "cardNumber": "EB06-006",
+    "rawNumber": "EB06-006",
+    "cardName": "ポートガス・D・エース",
+    "furigana": "ポートガス・ディー・エース",
+    "rarity": "R",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 6,
+    "power": 8000,
+    "counter": "-",
+    "attribute": "特",
+    "features": [
+      "アラバスタ王国",
+      "白ひげ海賊団"
+    ],
+    "block": 5,
+    "effectText": "登場時 自分のリーダーが「ポートガス・D・エース」の場合、自分の手札からパワー6000以下の、「モンキー・D・ルフィ」か「白ひげ海賊団」を含む特徴を持つキャラカード1枚までを、登場させる。その後、自分は、このターン中、キャラカードを登場できない。",
+    "trigger": "",
+    "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+    "seriesTitle": "エクストラブースター EAST BLUE",
+    "seriesCode": "EB-06",
+    "sourceModalId": "EB06-006",
+    "imagePath": "CardsWebP/Provisional/EB06/EB06-006_EB06-0006.webp",
+    "provisionalImageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0006.png",
+    "provisionalSource": "akihabara-cardshop",
+    "provisionalScope": "EB06",
+    "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-007_EB06-007.png",
@@ -168,7 +202,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-008_EB06-0080.png",
@@ -202,7 +236,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-009_EB06-009.png",
@@ -236,7 +270,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-012_EB06-012.png",
@@ -269,7 +303,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-013_EB06-013.png",
@@ -303,7 +337,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-015_EB06-015.png",
@@ -337,7 +371,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-016_EB06-016.jpg",
@@ -371,7 +405,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-017_EB06-017.png",
@@ -405,7 +439,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-018_EB06-018.png",
@@ -438,7 +472,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-022_EB06-022.jpg",
@@ -473,7 +507,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-024_EB06-0024.png",
@@ -507,7 +541,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-025_EB06-0025.png",
@@ -542,7 +576,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-026_EB06-026.png",
@@ -576,7 +610,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-027_EB06-027.png",
@@ -610,7 +644,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-028_EB06-028.png",
@@ -644,7 +678,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-031_EB06-031.png",
@@ -679,7 +713,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-033_EB06-033.png",
@@ -712,7 +746,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-034_EB06-0034.png",
@@ -745,7 +779,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-035_EB06-035.png",
@@ -778,7 +812,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-036_EB06-036.png",
@@ -812,7 +846,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-037_EB06-037.png",
@@ -846,7 +880,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-042_EB06-042.png",
@@ -880,7 +914,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-043_EB06-043.png",
@@ -914,7 +948,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-044_EB06-0044.png",
@@ -948,7 +982,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-045_EB06-045.png",
@@ -982,7 +1016,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-046_EB06-0046.png",
@@ -1015,7 +1049,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-047_EB06-047.png",
@@ -1049,7 +1083,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-052_EB06-052.png",
@@ -1083,7 +1117,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-053_EB06-053.png",
@@ -1117,7 +1151,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-055_EB06-055.png",
@@ -1151,7 +1185,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-056_EB06-056.png",
@@ -1184,7 +1218,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-057_EB06-057.png",
@@ -1217,7 +1251,7 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   },
   {
     "uniqueId": "EB06-058_EB06-058.png",
@@ -1251,6 +1285,6 @@
     "provisionalSource": "akihabara-cardshop",
     "provisionalScope": "EB06",
     "provisionalSourceUrl": "https://akihabara-cardshop.com/eb06/",
-    "provisionalUpdatedAt": "2026-12-29"
+    "provisionalUpdatedAt": "2026-12-30"
   }
 ]
